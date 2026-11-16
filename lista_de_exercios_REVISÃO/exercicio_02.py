@@ -6,5 +6,3 @@
 # ● A temperatura média do período.
 # ● Quantas vezes a temperatura ultrapassou a marca de perigo (acima de 35°C).
 
-while True: 
-    

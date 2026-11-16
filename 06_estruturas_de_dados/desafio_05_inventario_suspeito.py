@@ -12,3 +12,21 @@ SUA MISSÃO:
 """
 
 # TODO: Desenvolva o algoritmo abaixo:
+inventario_bruto = [
+    "Microscópio", "Tubos de Ensaio", "Microscópio",
+    "Bisturi", "Luvas", "Tubos de Ensaio", "Reagente X"
+]
+
+itens_unicos = list(set(inventario_bruto))
+print("Itens únicos encontrados:", itens_unicos)
+
+estoque_oficial = {
+    "Microscópio": 4,
+    "Tubos de Ensaio": 30,
+    "Bisturi": 10,
+    "Luvas": 50
+}
+print("\n--- Auditoria de Estoque ---")
+for item in itens_unicos:
+    quantidade = estoque_oficial.get(item, "ALERTA: Item não registrado no sistema!")
+    print(f"Item: {item} | Status/Qtd: {quantidade}")
